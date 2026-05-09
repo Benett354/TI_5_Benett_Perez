@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asuss\\Desktop\\Progra III\\SalesAgency\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF286D1-A732-450E-9315-CD51FD2D96AB}|SalesAgency\\SalesAgency.csproj|c:\\users\\asuss\\desktop\\progra iii\\salesagency\\salesagency\\frmtelefonocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BBF286D1-A732-450E-9315-CD51FD2D96AB}|SalesAgency\\SalesAgency.csproj|solutionrelative:salesagency\\frmtelefonocliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF286D1-A732-450E-9315-CD51FD2D96AB}|SalesAgency\\SalesAgency.csproj|c:\\users\\asuss\\desktop\\progra iii\\salesagency\\salesagency\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BBF286D1-A732-450E-9315-CD51FD2D96AB}|SalesAgency\\SalesAgency.csproj|solutionrelative:salesagency\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF286D1-A732-450E-9315-CD51FD2D96AB}|SalesAgency\\SalesAgency.csproj|c:\\users\\asuss\\desktop\\progra iii\\salesagency\\salesagency\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BBF286D1-A732-450E-9315-CD51FD2D96AB}|SalesAgency\\SalesAgency.csproj|solutionrelative:salesagency\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmTelefonoCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\SalesAgency\\SalesAgency\\FrmTelefonoCliente.cs",
+              "RelativeDocumentMoniker": "SalesAgency\\FrmTelefonoCliente.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\SalesAgency\\SalesAgency\\FrmTelefonoCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SalesAgency\\FrmTelefonoCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T23:56:37.559Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\SalesAgency\\SalesAgency\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "SalesAgency\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\SalesAgency\\SalesAgency\\FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SalesAgency\\FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T23:54:07.806Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\Progra III\\SalesAgency\\SalesAgency\\Form1.cs",
+              "RelativeDocumentMoniker": "SalesAgency\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\Progra III\\SalesAgency\\SalesAgency\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SalesAgency\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T23:08:05.583Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
